@@ -1,6 +1,6 @@
 {
 	"name": "disguise-osc",
-	"version": "2.2.0",
+	"version": "2.2.1",
 	"main": "src/main.js",
 	"license": "MIT",
 	"repository": {

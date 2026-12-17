@@ -3,7 +3,7 @@
 	"name": "disguise-osc",
 	"shortname": "d3-osc",
 	"description": "Provides osc controls/feedbacks for disguise servers",
-	"version": "2.2.0",
+	"version": "2.2.1",
 	"license": "MIT",
 	"repository": "git+https://github.com/bitfocus/companion-module-disguise-osc.git",
 	"bugs": "https://github.com/bitfocus/companion-module-disguise-osc/issues",
@@ -13,7 +13,9 @@
 			"email": "william@bitfocus.io"
 		}
 	],
-	"legacyIds": ["disguise"],
+	"legacyIds": [
+		"disguise"
+	],
 	"runtime": {
 		"type": "node26",
 		"api": "nodejs-ipc",
@@ -21,6 +23,11 @@
 		"entrypoint": "../src/main.js"
 	},
 	"manufacturer": "Disguise",
-	"products": ["OSC"],
-	"keywords": ["Protocol", "Disguise"]
+	"products": [
+		"OSC"
+	],
+	"keywords": [
+		"Protocol",
+		"Disguise"
+	]
 }
